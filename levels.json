@@ -6164,33 +6164,6 @@
     "showcaseVideo": "https://www.youtube.com/watch?v=gfH0s33Ymy8"
   },
   {
-    "rank": 92,
-    "name": "i n j u r y",
-    "image": null,
-    "id": null,
-    "accuracy": null,
-    "deaths": null,
-    "segments": [
-      {
-        "player": "kywy",
-        "range": "74.51",
-        "video": null
-      },
-      {
-        "player": "zXdasfsa",
-        "range": "18 - 81",
-        "video": null
-      },
-      {
-        "player": "EditorBails",
-        "range": "80.03 - 100",
-        "video": null
-      }
-    ],
-    "benchmark": false,
-    "showcaseVideo": null
-  },
-  {
     "rank": 93,
     "name": "Lightning Machine",
     "image": null,
