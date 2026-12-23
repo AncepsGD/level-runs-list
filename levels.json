@@ -3292,7 +3292,7 @@
     "rank": 28,
     "name": "Back On Track",
     "image": null,
-    "id": "80481445",
+    "id": "11756201",
     "accuracy": {
       "value": null,
       "player": null,
@@ -4244,7 +4244,7 @@
     "rank": 41,
     "name": "Vehemence",
     "image": null,
-    "id": null,
+    "id": 96572223,
     "accuracy": null,
     "deaths": null,
     "segments": [
@@ -4302,7 +4302,7 @@
   {
     "rank": 43,
     "name": "Azure Flare (VERTOP)",
-    "image": null,
+    "image": "https://levelthumbs.prevter.me/thumbnail/112752025",
     "id": "97429207",
     "accuracy": null,
     "deaths": null,
@@ -4323,8 +4323,8 @@
   },
   {
     "rank": 44,
-    "name": "ReTraY WaVe",
-    "image": null,
+    "name": "ReTray WaVe",
+    "image": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/e5021986b58a38ba58d9403a7f080cdee24c3c1a/images/thumbnails/ReTray%20WaVe.png",
     "id": null,
     "accuracy": {
       "value": null,
@@ -4605,7 +4605,7 @@
   {
     "rank": 52,
     "name": "KOCMOC UNLEASHED",
-    "image": null,
+    "image": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/KOCMOC%20UNLEASHED.png?raw=true",
     "id": null,
     "accuracy": null,
     "deaths": null,
@@ -4704,7 +4704,7 @@
   {
     "rank": 56,
     "name": "Sweeping Demon 2",
-    "image": null,
+    "image": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Sweeping%20Demon%202.png?raw=true",
     "id": null,
     "accuracy": {
       "value": null,
@@ -4947,7 +4947,7 @@
     "rank": 59,
     "name": "Artemis 13 (Unnerfed)",
     "image": null,
-    "id": null,
+    "id": 148599120,
     "accuracy": {
       "value": null,
       "player": null,
@@ -4961,7 +4961,7 @@
     "segments": [
       {
         "player": "Zoink",
-        "range": "83",
+        "range": "82",
         "video": null
       },
       {
@@ -4976,7 +4976,7 @@
   {
     "rank": 60,
     "name": "Tunnel of Serpent",
-    "image": null,
+    "image": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Tunnel%20of%20Serpent.png?raw=true",
     "id": null,
     "accuracy": {
       "value": null,
@@ -5076,7 +5076,7 @@
   {
     "rank": 63,
     "name": "Banshee",
-    "image": null,
+    "image": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Banshee.png?raw=true",
     "id": null,
     "accuracy": null,
     "deaths": null,
@@ -5253,8 +5253,8 @@
   {
     "rank": 67,
     "name": "Eternal Silence",
-    "image": null,
-    "id": "38692301",
+    "image": "https://levelthumbs.prevter.me/thumbnail/38692301",
+    "id": "83476262",
     "accuracy": {
       "value": "100",
       "player": "noname228g",
@@ -5447,9 +5447,9 @@
   },
   {
     "rank": 72,
-    "name": "Africa Circles",
+    "name": "Africa Circles (Unnerfed)",
     "image": null,
-    "id": null,
+    "id": 153405111,
     "accuracy": {
       "value": null,
       "player": null,
@@ -6286,7 +6286,7 @@
   {
     "rank": 85,
     "name": "Silent Circles (Starchman)",
-    "image": null,
+    "image": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Silent%20Circles%20(Starchman).png?raw=true",
     "id": null,
     "accuracy": {
       "value": null,
@@ -6361,7 +6361,7 @@
   {
     "rank": 87,
     "name": "Lightning Machine",
-    "image": null,
+    "image": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/fbe1663283b54f5b2884c3ed76a9eb55639c0668/images/thumbnails/Lightning%20Machine.png",
     "id": "135503335",
     "accuracy": null,
     "deaths": null,
