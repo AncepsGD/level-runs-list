@@ -2808,6 +2808,11 @@
         "player": "Emp",
         "range": "46 - 49.9",
         "video": "https://www.youtube.com/watch?v=UJme_XaE8oU"
+      },
+      {
+        "player": "Emp",
+        "range": "16  - 47.46",
+        "video": "https://youtu.be/ak-aH4QLnnE?t=4499"
       }
     ],
     "benchmark": false,
