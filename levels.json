@@ -6588,36 +6588,6 @@
     "showcaseVideo": "https://youtu.be/M5L-jkN8YoI"
   },
   {
-    "name": "WarCora",
-    "rank": 94,
-    "image": null,
-    "id": "89189775",
-    "accuracy": {
-      "value": null,
-      "player": null,
-      "video": null
-    },
-    "deaths": {
-      "value": null,
-      "player": null,
-      "video": null
-    },
-    "segments": [
-      {
-        "player": "seregiusz",
-        "range": "88",
-        "video": "https://youtu.be/j43oFL8EF3I"
-      },
-      {
-        "player": "seregiusz",
-        "range": "11.82 - 100",
-        "video": "https://www.youtube.com/watch?v=64FwRj24DxA"
-      }
-    ],
-    "benchmark": null,
-    "showcaseVideo": "https://www.youtube.com/watch?v=IkwmfQLjq9kDI0"
-  },
-  {
     "rank": 95,
     "name": "Eudemonic",
     "image": null,
