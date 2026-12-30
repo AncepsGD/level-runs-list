@@ -4657,88 +4657,6 @@
   },
   {
     "rank": 47,
-    "name": "Heliopolis",
-    "image": null,
-    "id": "136530685",
-    "accuracy": {
-      "value": "99.92",
-      "player": "Bradenbowl",
-      "video": "https://www.youtube.com/watch?v=BRq0zK20jzg"
-    },
-    "deaths": {
-      "value": "16",
-      "player": "Bradenbowl",
-      "video": "https://www.youtube.com/watch?v=BRq0zK20jzg"
-    },
-    "segments": [
-      {
-        "player": "Zoink",
-        "range": "85.26",
-        "video": "https://youtu.be/Hld_6Bmzu8M"
-      },
-      {
-        "player": "Zoink",
-        "range": "27.81 - 100",
-        "video": "https://youtu.be/2xoxF3F9Eg8?t=9803"
-      }
-    ],
-    "benchmark": false,
-    "showcaseVideo": "https://www.youtube.com/watch?v=gO1nQECPU2I"
-  },
-  {
-    "rank": 48,
-    "name": "Azure Flare (VERTOP)",
-    "image": "https://levelthumbs.prevter.me/thumbnail/112752025",
-    "id": "97429207",
-    "accuracy": null,
-    "deaths": null,
-    "segments": [
-      {
-        "player": "VERTOP",
-        "range": "49",
-        "video": "https://youtu.be/PeT5GAsu-rM"
-      },
-      {
-        "player": "VERTOP",
-        "range": "44 - 100",
-        "video": "https://youtu.be/5C4xbt-yIeQ"
-      }
-    ],
-    "benchmark": false,
-    "showcaseVideo": "https://www.youtube.com/watch?v=wNzHFGg4Dqs"
-  },
-  {
-    "rank": 49,
-    "name": "Silent AcropoliX",
-    "image": null,
-    "id": "20846131",
-    "accuracy": {
-      "value": null,
-      "player": null,
-      "video": null
-    },
-    "deaths": {
-      "value": null,
-      "player": null,
-      "video": null
-    },
-    "segments": [
-      {
-        "player": "SeptaGon7",
-        "range": "51",
-        "video": "https://www.youtube.com/watch?v=KCX1UHsCG-g"
-      },
-      {
-        "player": "SeptaGon7",
-        "range": "66 - 79",
-        "video": "https://files.catbox.moe/tcmqsk.mp4"
-      }
-    ],
-    "benchmark": false,
-    "showcaseVideo": "https://www.youtube.com/watch?v=BrEuDSpVD_A"
-  },
-  {
-    "rank": 50,
     "name": "Angelicide (Druki)",
     "image": null,
     "id": "102135018",
@@ -4771,6 +4689,88 @@
     ],
     "benchmark": false,
     "showcaseVideo": "https://www.youtube.com/watch?v=RYilXu3xBag"
+  },
+  {
+    "rank": 48,
+    "name": "Heliopolis",
+    "image": null,
+    "id": "136530685",
+    "accuracy": {
+      "value": "99.92",
+      "player": "Bradenbowl",
+      "video": "https://www.youtube.com/watch?v=BRq0zK20jzg"
+    },
+    "deaths": {
+      "value": "16",
+      "player": "Bradenbowl",
+      "video": "https://www.youtube.com/watch?v=BRq0zK20jzg"
+    },
+    "segments": [
+      {
+        "player": "Zoink",
+        "range": "85.26",
+        "video": "https://youtu.be/Hld_6Bmzu8M"
+      },
+      {
+        "player": "Zoink",
+        "range": "27.81 - 100",
+        "video": "https://youtu.be/2xoxF3F9Eg8?t=9803"
+      }
+    ],
+    "benchmark": false,
+    "showcaseVideo": "https://www.youtube.com/watch?v=gO1nQECPU2I"
+  },
+  {
+    "rank": 49,
+    "name": "Azure Flare (VERTOP)",
+    "image": "https://levelthumbs.prevter.me/thumbnail/112752025",
+    "id": "97429207",
+    "accuracy": null,
+    "deaths": null,
+    "segments": [
+      {
+        "player": "VERTOP",
+        "range": "49",
+        "video": "https://youtu.be/PeT5GAsu-rM"
+      },
+      {
+        "player": "VERTOP",
+        "range": "44 - 100",
+        "video": "https://youtu.be/5C4xbt-yIeQ"
+      }
+    ],
+    "benchmark": false,
+    "showcaseVideo": "https://www.youtube.com/watch?v=wNzHFGg4Dqs"
+  },
+  {
+    "rank": 50,
+    "name": "Silent AcropoliX",
+    "image": null,
+    "id": "20846131",
+    "accuracy": {
+      "value": null,
+      "player": null,
+      "video": null
+    },
+    "deaths": {
+      "value": null,
+      "player": null,
+      "video": null
+    },
+    "segments": [
+      {
+        "player": "SeptaGon7",
+        "range": "51",
+        "video": "https://www.youtube.com/watch?v=KCX1UHsCG-g"
+      },
+      {
+        "player": "SeptaGon7",
+        "range": "66 - 79",
+        "video": "https://files.catbox.moe/tcmqsk.mp4"
+      }
+    ],
+    "benchmark": false,
+    "showcaseVideo": "https://www.youtube.com/watch?v=BrEuDSpVD_A"
   },
   {
     "rank": 51,
